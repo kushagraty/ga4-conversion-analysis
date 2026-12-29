@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "ba4ad82c1ad449ddbc05",
+  "position": {
+    "x": 328,
+    "y": 120,
+    "width": 306,
+    "height": 116,
+    "z": 6000,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Order value"
+                }
+              },
+              "queryRef": "Journey.Order value",
+              "nativeQueryRef": "Order value"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Order value'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

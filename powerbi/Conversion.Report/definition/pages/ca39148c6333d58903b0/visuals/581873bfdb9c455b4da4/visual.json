@@ -1,0 +1,160 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "581873bfdb9c455b4da4",
+  "position": {
+    "x": 12,
+    "y": 414,
+    "width": 1256,
+    "height": 294,
+    "z": 2000,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "cohort"
+                }
+              },
+              "queryRef": "Journey.cohort",
+              "nativeQueryRef": "cohort"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Started sessions"
+                }
+              },
+              "queryRef": "Journey.Started sessions",
+              "nativeQueryRef": "Started sessions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Funnel CVR"
+                }
+              },
+              "queryRef": "Journey.Funnel CVR",
+              "nativeQueryRef": "Funnel CVR"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "November CVR"
+                }
+              },
+              "queryRef": "Journey.November CVR",
+              "nativeQueryRef": "November CVR"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "November mix CVR"
+                }
+              },
+              "queryRef": "Journey.November mix CVR",
+              "nativeQueryRef": "November mix CVR"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Within effect pp"
+                }
+              },
+              "queryRef": "Journey.Within effect pp",
+              "nativeQueryRef": "Within effect pp"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Mix effect pp"
+                }
+              },
+              "queryRef": "Journey.Mix effect pp",
+              "nativeQueryRef": "Mix effect pp"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Journey"
+                  }
+                },
+                "Property": "cohort"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Changes from November in percentage points'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

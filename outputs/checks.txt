@@ -1,0 +1,13 @@
+PASS  BigQuery script parsed as three statements; no cloud execution
+PASS  92 dates and 4,295,584 events in the full inventory
+PASS  Source event counts reconcile
+PASS  Unique composite session key
+PASS  Non-decreasing stage times
+PASS  Monotone closed funnel in every segment
+PASS  Purchase scope reconciliation
+PASS  Funnel totals reconcile
+PASS  Priced order count within ID coverage
+PASS  Fixed mix effects reconcile to observed changes
+PASS  One row per month, device and acquisition group
+PASS  Scenario respects checkout ceiling
+Parquet SHA256 a8f39b72fdadd3e5fd6d1e77e5812f17339dedf021cf82532d115d721981d6b9

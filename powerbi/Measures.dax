@@ -1,0 +1,86 @@
+Started sessions =
+SUM(Journey[sessions])
+
+Product views =
+SUM(Journey[viewed])
+
+Cart sessions =
+SUM(Journey[carted])
+
+Checkout sessions =
+SUM(Journey[checkouts])
+
+Completed paths =
+SUM(Journey[buyers])
+
+Purchase sessions =
+SUM(Journey[any_purchase])
+
+Purchase hits =
+SUM(Journey[purchase_events])
+
+Masked IDs =
+SUM(Journey[missing_ids])
+
+Repeated IDs =
+SUM(Journey[repeated_ids])
+
+No prior checkout =
+SUM(Journey[no_checkout])
+
+Priced orders =
+SUM(Journey[priced_orders])
+
+Priced revenue =
+SUM(Journey[priced_usd])
+
+Funnel CVR =
+DIVIDE([Completed paths],[Started sessions])
+
+Any purchase CVR =
+DIVIDE([Purchase sessions],[Started sessions])
+
+Completion rate =
+DIVIDE([Completed paths],[Checkout sessions])
+
+Cart to checkout =
+DIVIDE([Checkout sessions],[Cart sessions])
+
+Product to cart =
+DIVIDE([Cart sessions],[Product views])
+
+Stage sessions =
+SWITCH(SELECTEDVALUE(Steps[Stage]),"1 Session start",[Started sessions],"2 Product view",[Product views],"3 Add to cart",[Cart sessions],"4 Checkout",[Checkout sessions],"5 Purchase",[Completed paths])
+
+Share of starts =
+DIVIDE([Stage sessions],[Started sessions])
+
+Step loss =
+VAR previousCount = SWITCH(SELECTEDVALUE(Steps[Stage]),"2 Product view",[Started sessions],"3 Add to cart",[Product views],"4 Checkout",[Cart sessions],"5 Purchase",[Checkout sessions]) RETURN DIVIDE(previousCount-[Stage sessions],previousCount)
+
+Outside path =
+[Purchase sessions]-[Completed paths]
+
+Order value =
+DIVIDE([Priced revenue],[Priced orders])
+
+Lift pp =
+SELECTEDVALUE(Lift[Points],1)
+
+Additional orders =
+MIN([Checkout sessions]-[Completed paths],[Checkout sessions]*[Lift pp]/100)
+
+Revenue scenario =
+[Additional orders]*[Order value]
+
+November CVR =
+CALCULATE([Funnel CVR], Journey[cohort]="202011")
+
+November mix CVR =
+VAR devices0 = CALCULATETABLE(VALUES(Journey[device]),Journey[cohort]="202011") VAR denominator0 = CALCULATE([Started sessions],Journey[cohort]="202011") RETURN IF(COUNTROWS(FILTER(devices0,ISBLANK([Funnel CVR])))=0,DIVIDE(SUMX(devices0,CALCULATE([Started sessions],Journey[cohort]="202011")*[Funnel CVR]),denominator0))
+
+Within effect pp =
+IF(NOT ISBLANK([November mix CVR]),100*([November mix CVR]-[November CVR]))
+
+Mix effect pp =
+IF(NOT ISBLANK([November mix CVR]),100*([Funnel CVR]-[November mix CVR]))

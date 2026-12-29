@@ -1,0 +1,2 @@
+event_rows,days,missing_keys,starts,raw_purchases,purchase_without_start,sessions,buyers,purchase_events,repeated_ids,missing_ids,no_checkout,priced_orders,priced_usd,outside_funnel,buyers_with_ties
+844030,92,0,354970,5692,113,354857,2802,5579,332,886,3,2778,196949.0,1943,524

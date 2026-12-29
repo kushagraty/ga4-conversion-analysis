@@ -1,0 +1,188 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "cc092f81ced52d5e88c2",
+  "position": {
+    "x": 12,
+    "y": 250,
+    "width": 1256,
+    "height": 458,
+    "z": 8000,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "device"
+                }
+              },
+              "queryRef": "Journey.device",
+              "nativeQueryRef": "device"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "channel"
+                }
+              },
+              "queryRef": "Journey.channel",
+              "nativeQueryRef": "channel"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Started sessions"
+                }
+              },
+              "queryRef": "Journey.Started sessions",
+              "nativeQueryRef": "Started sessions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Product views"
+                }
+              },
+              "queryRef": "Journey.Product views",
+              "nativeQueryRef": "Product views"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Cart sessions"
+                }
+              },
+              "queryRef": "Journey.Cart sessions",
+              "nativeQueryRef": "Cart sessions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Checkout sessions"
+                }
+              },
+              "queryRef": "Journey.Checkout sessions",
+              "nativeQueryRef": "Checkout sessions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Completed paths"
+                }
+              },
+              "queryRef": "Journey.Completed paths",
+              "nativeQueryRef": "Completed paths"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Funnel CVR"
+                }
+              },
+              "queryRef": "Journey.Funnel CVR",
+              "nativeQueryRef": "Funnel CVR"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Completion rate"
+                }
+              },
+              "queryRef": "Journey.Completion rate",
+              "nativeQueryRef": "Completion rate"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Journey"
+                  }
+                },
+                "Property": "Started sessions"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'First-user acquisition groups | not session attribution'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "99e97ad3a236266cb474",
+  "position": {
+    "x": 12,
+    "y": 250,
+    "width": 1256,
+    "height": 458,
+    "z": 9000,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Lift"
+                    }
+                  },
+                  "Property": "Points"
+                }
+              },
+              "queryRef": "Lift.Points",
+              "nativeQueryRef": "Points"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Checkout sessions"
+                }
+              },
+              "queryRef": "Journey.Checkout sessions",
+              "nativeQueryRef": "Checkout sessions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Completed paths"
+                }
+              },
+              "queryRef": "Journey.Completed paths",
+              "nativeQueryRef": "Completed paths"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Additional orders"
+                }
+              },
+              "queryRef": "Journey.Additional orders",
+              "nativeQueryRef": "Additional orders"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Order value"
+                }
+              },
+              "queryRef": "Journey.Order value",
+              "nativeQueryRef": "Order value"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Revenue scenario"
+                }
+              },
+              "queryRef": "Journey.Revenue scenario",
+              "nativeQueryRef": "Revenue scenario"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Lift"
+                  }
+                },
+                "Property": "Points"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Hypothetical only | one order per incremental completion at selected cohort AOV'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

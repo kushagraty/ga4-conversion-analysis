@@ -1,0 +1,174 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "4741a0eb4166d3a58d11",
+  "position": {
+    "x": 12,
+    "y": 250,
+    "width": 1256,
+    "height": 458,
+    "z": 8000,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "cohort"
+                }
+              },
+              "queryRef": "Journey.cohort",
+              "nativeQueryRef": "cohort"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "device"
+                }
+              },
+              "queryRef": "Journey.device",
+              "nativeQueryRef": "device"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Purchase sessions"
+                }
+              },
+              "queryRef": "Journey.Purchase sessions",
+              "nativeQueryRef": "Purchase sessions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Outside path"
+                }
+              },
+              "queryRef": "Journey.Outside path",
+              "nativeQueryRef": "Outside path"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Any purchase CVR"
+                }
+              },
+              "queryRef": "Journey.Any purchase CVR",
+              "nativeQueryRef": "Any purchase CVR"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Funnel CVR"
+                }
+              },
+              "queryRef": "Journey.Funnel CVR",
+              "nativeQueryRef": "Funnel CVR"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Priced orders"
+                }
+              },
+              "queryRef": "Journey.Priced orders",
+              "nativeQueryRef": "Priced orders"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Journey"
+                    }
+                  },
+                  "Property": "Priced revenue"
+                }
+              },
+              "queryRef": "Journey.Priced revenue",
+              "nativeQueryRef": "Priced revenue"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Journey"
+                  }
+                },
+                "Property": "cohort"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Events within sessions with recorded starts | flags can overlap'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
